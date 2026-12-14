@@ -1,13 +1,218 @@
+
 <!DOCTYPE html>
 <html lang="es-MX">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de privacidad | ProntoCheck</title><style>body{margin:0;background:#f4f6f9;color:#243044;font:16px/1.7 system-ui,sans-serif}main{max-width:780px;margin:32px auto;padding:clamp(20px,5vw,48px);background:white;border:1px solid #dce2ea;border-radius:12px}h1{line-height:1.2;color:#16365c}h2{font-size:1.2rem;color:#16365c;margin-top:28px}a{color:#145ba0;overflow-wrap:anywhere}header{border-bottom:1px solid #dce2ea;padding-bottom:18px}footer{border-top:1px solid #dce2ea;margin-top:32px;padding-top:16px;color:#536174}</style></head>
-<body><main><header><strong>VR Tecnologías · ProntoCheck</strong><h1>Política de privacidad</h1><p>Última actualización: 14 de diciembre de 2026</p></header>
-<p>Esta política describe el tratamiento de datos personales en ProntoCheck, aplicación de registro de asistencia desarrollada por VR Tecnologías, México, actualmente en etapa de pruebas.</p>
-<h2>1. Datos personales y finalidades</h2><ul><li>Nombre, apellidos y correo electrónico: identificación y administración de usuarios.</li><li>Contraseña: autenticación y control de acceso.</li><li>Ubicación GPS: registro y verificación de la ubicación al registrar asistencia.</li><li>Fotografías: captura y almacenamiento de imágenes relacionadas con la operación de la aplicación.</li><li>Registros de asistencia: registro, consulta y administración de la asistencia.</li></ul><p>Las cuentas son creadas por el administrador, no mediante registro autónomo de los usuarios.</p>
-<h2>2. Permisos del dispositivo</h2><p>La ubicación se obtiene únicamente al registrar asistencia. La cámara se utiliza para tomar fotografías que se almacenan. Los permisos pueden administrarse en los ajustes de Android; revocarlos puede impedir las funciones que los requieren.</p>
-<h2>3. Procesamiento y acceso a los datos</h2><p>ProntoCheck utiliza Supabase como proveedor de infraestructura para procesar y almacenar información necesaria para el servicio. Consulta su <a href="https://supabase.com/privacy">política de privacidad</a>. Para conocer qué administradores pueden acceder a tus datos de asistencia y fotografías, puedes contactar al desarrollador.</p>
-<h2>4. Seguridad</h2><p>El acceso a la aplicación requiere credenciales. Ningún sistema informático puede garantizar seguridad absoluta. Puedes comunicar cualquier incidente de privacidad al correo indicado abajo.</p>
-<h2>5. Conservación y eliminación</h2><p>Durante la etapa de pruebas todavía no se ha establecido un plazo definitivo de conservación. La eliminación automática de cuentas está pendiente de implementación. Puedes contactar al desarrollador para solicitar información sobre la conservación de tus datos o presentar una solicitud de eliminación de tu cuenta, fotografías, ubicación y registros de asistencia. Las solicitudes se evaluarán considerando las obligaciones legales de conservación aplicables.</p>
-<h2>6. Derechos de los usuarios</h2><p>Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos personales, conforme a la legislación aplicable, mediante el correo de contacto.</p>
-<h2>7. Actualizaciones</h2><p>Esta política podrá actualizarse para reflejar cambios en la aplicación y en el tratamiento de los datos.</p>
-<h2>8. Contacto</h2><p>VR Tecnologías — ProntoCheck<br>México<br>Correo electrónico: <a href="mailto:isc.luisangel@gmail.com">isc.luisangel@gmail.com</a></p><footer>ProntoCheck · VR Tecnologías</footer></main></body></html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Política de privacidad | ProntoCheck</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #f4f6f9;
+            color: #243044;
+            font: 16px/1.7 system-ui, sans-serif;
+        }
+
+        main {
+            max-width: 780px;
+            margin: 32px auto;
+            padding: clamp(20px, 5vw, 48px);
+            background: white;
+            border: 1px solid #dce2ea;
+            border-radius: 12px;
+        }
+
+        h1 {
+            line-height: 1.2;
+            color: #16365c;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            color: #16365c;
+            margin-top: 28px;
+        }
+
+        a {
+            color: #145ba0;
+            overflow-wrap: anywhere;
+        }
+
+        header {
+            border-bottom: 1px solid #dce2ea;
+            padding-bottom: 18px;
+        }
+
+        footer {
+            border-top: 1px solid #dce2ea;
+            margin-top: 32px;
+            padding-top: 16px;
+            color: #536174;
+        }
+    </style>
+</head>
+
+<body>
+<main>
+
+    <header>
+        <strong>VR Tecnologías · ProntoCheck</strong>
+        <h1>Política de privacidad</h1>
+        <p>Última actualización: 14 de diciembre de 2026</p>
+    </header>
+
+    <p>
+        Esta política describe el tratamiento de datos personales
+        en ProntoCheck, aplicación de registro y control de asistencia
+        desarrollada por VR Tecnologías, México, actualmente en
+        etapa de pruebas.
+    </p>
+
+    <h2>1. Datos personales y finalidades</h2>
+
+    <p>ProntoCheck recopila y procesa los siguientes datos:</p>
+
+    <ul>
+        <li>Nombre y apellidos: identificación de los empleados.</li>
+        <li>Correo electrónico: identificación y acceso a la aplicación.</li>
+        <li>Contraseña: autenticación y control de acceso.</li>
+        <li>Número telefónico: información de contacto.</li>
+        <li>Domicilio: administración de la información del empleado.</li>
+        <li>Ubicación GPS: validación de la ubicación al registrar asistencia.</li>
+        <li>Fotografías: identificación y registro del personal.</li>
+        <li>Datos biométricos faciales: verificación de la identidad del empleado.</li>
+        <li>Registros de asistencia: administración de entradas y salidas.</li>
+        <li>Centro de trabajo asignado: gestión y validación de asistencia.</li>
+    </ul>
+
+    <p>
+        Las cuentas son creadas por el administrador de la organización,
+        no mediante registro autónomo de los usuarios.
+    </p>
+
+    <h2>2. Permisos del dispositivo</h2>
+
+    <p>
+        La ubicación GPS se obtiene únicamente al registrar asistencia.
+        La cámara se utiliza para capturar fotografías y realizar
+        funciones de registro y reconocimiento facial.
+    </p>
+
+    <p>
+        Los permisos pueden administrarse desde los ajustes de Android.
+        Revocarlos puede impedir el funcionamiento de las características
+        que los requieren.
+    </p>
+
+    <h2>3. Tratamiento de datos biométricos</h2>
+
+    <p>
+        ProntoCheck recopila y procesa información biométrica facial
+        con la finalidad de verificar la identidad de los empleados
+        durante el registro de asistencia y prevenir registros
+        realizados por terceros.
+    </p>
+
+    <p>
+        Las fotografías y los datos biométricos faciales pueden
+        almacenarse en la infraestructura de Supabase como parte
+        del funcionamiento de la aplicación.
+    </p>
+
+    <p>
+        Los usuarios pueden solicitar información sobre el tratamiento
+        de sus datos biométricos y ejercer sus derechos mediante
+        los canales de contacto indicados en esta política.
+    </p>
+
+    <h2>4. Procesamiento y acceso a los datos</h2>
+
+    <p>
+        ProntoCheck utiliza Supabase como proveedor de infraestructura
+        para procesar y almacenar la información necesaria para
+        el funcionamiento del servicio.
+    </p>
+
+    <p>
+        Consulta la
+        <a href="https://supabase.com/privacy">
+            política de privacidad de Supabase
+        </a>.
+    </p>
+
+    <p>
+        Los administradores autorizados de cada organización pueden
+        consultar y gestionar la información de los empleados
+        relacionada con el control de asistencia.
+    </p>
+
+    <h2>5. Seguridad</h2>
+
+    <p>
+        El acceso a la aplicación requiere credenciales de autenticación.
+        Ningún sistema informático puede garantizar seguridad absoluta.
+        Los usuarios pueden comunicar cualquier incidente de privacidad
+        mediante el correo electrónico de soporte.
+    </p>
+
+    <h2>6. Conservación y eliminación de datos</h2>
+
+    <p>
+        Durante la etapa de pruebas todavía no se ha establecido
+        un plazo definitivo de conservación de los datos.
+    </p>
+
+    <p>
+        Los usuarios pueden solicitar la eliminación de su cuenta
+        y de sus datos personales, incluyendo fotografías, información
+        biométrica facial, ubicación y registros de asistencia,
+        mediante el administrador de su organización o el correo
+        electrónico de soporte.
+    </p>
+
+    <p>
+        El administrador puede gestionar la eliminación de las cuentas
+        y los datos asociados. Las solicitudes se atenderán considerando
+        las obligaciones legales de conservación que resulten aplicables.
+    </p>
+
+    <h2>7. Derechos de los usuarios</h2>
+
+    <p>
+        Los usuarios pueden solicitar el acceso, rectificación,
+        cancelación u oposición al tratamiento de sus datos personales,
+        conforme a la legislación aplicable en México.
+    </p>
+
+    <p>
+        Estas solicitudes pueden presentarse mediante el correo
+        electrónico de contacto indicado en esta política.
+    </p>
+
+    <h2>8. Actualizaciones</h2>
+
+    <p>
+        Esta política podrá actualizarse para reflejar cambios
+        en la aplicación, sus funcionalidades y el tratamiento
+        de los datos personales.
+    </p>
+
+    <h2>9. Contacto</h2>
+
+    <p>
+        VR Tecnologías — ProntoCheck<br>
+        México<br>
+        Correo electrónico de soporte:
+        <a href="mailto:vrtecnologias.soporte@gmail.com">
+            vrtecnologias.soporte@gmail.com
+        </a>
+    </p>
+
+    <footer>
+        ProntoCheck · VR Tecnologías
+    </footer>
+
+</main>
+</body>
+</html>
